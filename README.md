@@ -13,7 +13,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Open%20Projects-black)](https://github.com/HelmiMurad/AIXORA)
 
 🌐 **Official Repository | المستودع الرسمي:**  
-https://github.com/HelmiMurad/AIXORA
+[https://github.com/HelmiMurad/AIXORA](https://github.com/HelmiMurad/AIXORA-AI-Innovation-Graduation-Projects-By-Helmi-Murad1)
 
 👨‍🏫 **Academic Supervisor | المشرف الأكاديمي:**  
 **Eng. Helmi Murad | م. حلمي مراد**
