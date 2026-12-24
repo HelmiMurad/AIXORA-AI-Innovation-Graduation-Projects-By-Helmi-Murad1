@@ -766,7 +766,7 @@ Academic and Practical Project Supervision
 https://github.com/HelmiMurad
 
 **Official AIXORA Repository:**  
-https://github.com/HelmiMurad/AIXORA
+[https://github.com/HelmiMurad/AIXORA](https://github.com/HelmiMurad/AIXORA-AI-Innovation-Graduation-Projects-By-Helmi-Murad1)
 
 ---
 
